@@ -27,6 +27,8 @@ competition-guide/
 ├── slides.html      ← 專題簡報組（SOP / 母片版面 / 評分 / 計畫）
 ├── scratch.html     ← Scratch 組
 ├── practice.html    ← 模擬練習題（簡報 / 繪圖 / Scratch 各 3 題）
+├── rules.html       ← 校內初賽辦法（每年更新）
+├── files/           ← 供下載的文件（檔名用英文，如 school_rules_116.docx）
 ├── images/          ← 圖片一律放這裡，HTML 用相對路徑 images/xxx.jpg
 └── private/         ← 不上傳（.gitignore）
 ```
